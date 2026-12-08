@@ -1,0 +1,6 @@
+anthropic>=2.18
+streamlit>=1.40
+pypdf
+pandas
+openpyxl
+reportlab
